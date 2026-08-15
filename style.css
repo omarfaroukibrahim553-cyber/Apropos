@@ -18,12 +18,13 @@
 }
  
 *{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
 body{
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color:var(--bg);
   color:var(--ink);
   line-height:1.6;
+  overflow-x:hidden;
 }
 h1,h2,h3,h4{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;color:var(--heading);}
 a{color:inherit;text-decoration:none;}
@@ -183,12 +184,14 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:64
   margin:5px 8px 5px 0;
   border-radius:20px;
   border:1px solid var(--accent-border);
-  flex:0 0 auto;
+  flex:0 1 auto;
+  min-width:0;
+  max-width:100%;
 }
 .skill:hover{background-color:var(--accent);}
 .skill:hover h4, .skill:hover p{color:#ffffff;}
-.skill h4{font-size:.92rem;margin:0 0 3px 0;color:#16a085;font-weight:600;}
-.skill p{font-size:.8rem;color:#0e8a70;margin:0;}
+.skill h4{font-size:.92rem;margin:0 0 3px 0;color:#16a085;font-weight:600;overflow-wrap:break-word;}
+.skill p{font-size:.8rem;color:#0e8a70;margin:0;overflow-wrap:break-word;}
  
 /* ---------- CONTACT ---------- */
 .contact-band{background:transparent;border:none;}
